@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 350" width="1000" height="350">
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+<radialGradient id="dot"><stop offset="0" stop-color="#fff"/><stop offset=".4" stop-color="#f59e0b"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient>
+<style>
+.f{fill:none;stroke:#f59e0b;stroke-width:2.4;stroke-dasharray:8 7;animation:flow 1s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-30}}
+.p{animation:glow 6.3s ease-in-out infinite;stroke-opacity:.45}
+@keyframes glow{0%,100%{stroke-opacity:.45;stroke-width:2}12%{stroke-opacity:1;stroke-width:3.5}30%{stroke-opacity:.45;stroke-width:2}}
+.n{font:600 14.5px 'Segoe UI',Inter,Helvetica,Arial,sans-serif;fill:#e6edf3}
+.k{font:700 12px 'Segoe UI',Inter,Helvetica,Arial,sans-serif;fill:#0d1117}
+.h{font:700 13px 'Segoe UI',Inter,Helvetica,Arial,sans-serif;fill:#8b949e;letter-spacing:3px}
+</style>
+</defs>
+<rect width="1000" height="350" rx="16" fill="#0d1117" stroke="#30363d"/>
+<text class="h" x="40" y="36">WORKFLOW</text>
+<rect x="40" y="44" width="70" height="3" rx="2" fill="#db2777"><animate attributeName="width" values="20;110;20" dur="4s" repeatCount="indefinite"/></rect>
+<path class="f" d="M236,112 L276,112" marker-end="url(#ar)"/><path class="f" d="M477,112 L517,112" marker-end="url(#ar)"/><path class="f" d="M718,112 L758,112" marker-end="url(#ar)"/><path class="f" d="M862,154 L862,214" marker-end="url(#ar)"/><path class="f" d="M764,262 L724,262" marker-end="url(#ar)"/><path class="f" d="M523,262 L483,262" marker-end="url(#ar)"/>
+<circle r="9" fill="url(#dot)"><animateMotion dur="6.3s" repeatCount="indefinite" path="M138,112 L379,112 L621,112 L862,112 L862,262 L621,262 L379,262"/></circle>
+<g><rect x="40" y="70" width="196" height="84" rx="14" fill="#161b22" stroke="#db2777" stroke-width="2" class="p" style="animation-delay:0.00s"/>
+<circle cx="56" cy="70" r="12" fill="#db2777"/><text class="k" x="56" y="74" text-anchor="middle">1</text><text class="n" x="138" y="117" text-anchor="middle">Upload PDFs</text></g><g><rect x="282" y="70" width="196" height="84" rx="14" fill="#161b22" stroke="#f59e0b" stroke-width="2" class="p" style="animation-delay:0.90s"/>
+<circle cx="298" cy="70" r="12" fill="#f59e0b"/><text class="k" x="298" y="74" text-anchor="middle">2</text><text class="n" x="379" y="117" text-anchor="middle">Parse pages</text></g><g><rect x="523" y="70" width="196" height="84" rx="14" fill="#161b22" stroke="#db2777" stroke-width="2" class="p" style="animation-delay:1.80s"/>
+<circle cx="539" cy="70" r="12" fill="#db2777"/><text class="k" x="539" y="74" text-anchor="middle">3</text><text class="n" x="621" y="117" text-anchor="middle">Chunk text</text></g><g><rect x="764" y="70" width="196" height="84" rx="14" fill="#161b22" stroke="#f59e0b" stroke-width="2" class="p" style="animation-delay:2.70s"/>
+<circle cx="780" cy="70" r="12" fill="#f59e0b"/><text class="k" x="780" y="74" text-anchor="middle">4</text><text class="n" x="862" y="117" text-anchor="middle">Extract facts with LLM</text></g><g><rect x="764" y="220" width="196" height="84" rx="14" fill="#161b22" stroke="#db2777" stroke-width="2" class="p" style="animation-delay:3.60s"/>
+<circle cx="780" cy="220" r="12" fill="#db2777"/><text class="k" x="780" y="224" text-anchor="middle">5</text><text class="n" x="862" y="258" text-anchor="middle">Normalise and match</text><text class="n" x="862" y="276" text-anchor="middle">entities</text></g><g><rect x="523" y="220" width="196" height="84" rx="14" fill="#161b22" stroke="#f59e0b" stroke-width="2" class="p" style="animation-delay:4.50s"/>
+<circle cx="539" cy="220" r="12" fill="#f59e0b"/><text class="k" x="539" y="224" text-anchor="middle">6</text><text class="n" x="621" y="267" text-anchor="middle">Build relationships</text></g><g><rect x="282" y="220" width="196" height="84" rx="14" fill="#161b22" stroke="#db2777" stroke-width="2" class="p" style="animation-delay:5.40s"/>
+<circle cx="298" cy="220" r="12" fill="#db2777"/><text class="k" x="298" y="224" text-anchor="middle">7</text><text class="n" x="379" y="258" text-anchor="middle">Explain with page</text><text class="n" x="379" y="276" text-anchor="middle">evidence</text></g>
+</svg>
